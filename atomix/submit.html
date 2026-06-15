@@ -1,4 +1,127 @@
-<table width="100%" cellpadding="5" bgcolor="#C0C0C0" border="3" style="border-style: outset;">
+```html
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>~*~ SUBMIT TO ATOMIX ~*~</title>
+</head>
+
+<body bgcolor="#000080" text="#00FF00" link="#FFFF00" vlink="#FF00FF">
+
+<center>
+
+<table border="5" cellpadding="10" width="700" bgcolor="#C0C0C0" style="border-style: ridge;">
+<tr>
+<td align="center">
+
+<font face="Comic Sans MS, cursive" size="7" color="#EF0307">
+<b>~*~ A T O M I X ~*~</b>
+</font>
+
+<br>
+
+<font face="Comic Sans MS, cursive" size="3" color="#000080">
+<marquee behavior="alternate" scrollamount="5">
+*** SUBMIT YOUR CARNAGE *** FLASH NEVER DIES *** EMAILS CHECKED REGULARLY ***
+</marquee>
+</font>
+
+<br>
+
+<img src="https://i.imgur.com/0p4G5gM.gif" alt="under construction">
+<img src="https://i.imgur.com/0p4G5gM.gif" alt="under construction">
+<img src="https://i.imgur.com/0p4G5gM.gif" alt="under construction">
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<table border="0" cellpadding="0" cellspacing="10" width="700">
+<tr>
+
+<!-- LEFT NAV -->
+<td valign="top" width="150" bgcolor="#C0C0C0">
+
+<table width="100%" border="3" bgcolor="#808080" style="border-style: outset;">
+<tr>
+<td align="center">
+<font color="#FFFFFF" face="Arial">
+<b>NAVIGATION</b>
+</font>
+</td>
+</tr>
+</table>
+
+<br>
+
+<table width="100%" cellpadding="4">
+<tr><td bgcolor="#FFFFFF" style="border-style: outset; border-width:2px;"><a href="/atomix">&gt;&gt; Home</a></td></tr>
+<tr><td bgcolor="#FFFFFF" style="border-style: outset; border-width:2px;"><a href="/atomix/submit">&gt;&gt; Submit a Movie</a></td></tr>
+<tr><td bgcolor="#FFFFFF" style="border-style: outset; border-width:2px;"><a href="/atomix/archive">&gt;&gt; Archive</a></td></tr>
+<tr><td bgcolor="#FFFFFF" style="border-style: outset; border-width:2px;"><a href="#">&gt;&gt; Guestbook</a></td></tr>
+<tr><td bgcolor="#FFFFFF" style="border-style: outset; border-width:2px;"><a href="/atomix/about">&gt;&gt; About</a></td></tr>
+<tr><td bgcolor="#FFFFFF" style="border-style: outset; border-width:2px;"><a href="mailto:alendzi@protonmail.com">&gt;&gt; Email Us</a></td></tr>
+</table>
+
+<br>
+
+<table width="100%" border="3" bgcolor="#008000" style="border-style: outset;">
+<tr>
+<td align="center">
+<font color="#FFFFFF" face="Arial" size="-1">
+<b>SUBMISSIONS</b>
+</font>
+</td>
+</tr>
+
+<tr>
+<td bgcolor="#000000" align="center">
+<font face="Courier New" color="#00FF00">
+OPEN
+</font>
+</td>
+</tr>
+</table>
+
+</td>
+
+<!-- MAIN CONTENT -->
+<td valign="top">
+
+<table width="100%" cellpadding="10" bgcolor="#FFFF99" border="3" style="border-style: inset;">
+<tr>
+<td>
+
+<font face="Arial" color="#000000">
+
+<b>Submit Your Animation</b>
+
+<br><br>
+
+Got a stick figure animation?
+
+<br><br>
+
+Send it in.
+
+<br><br>
+
+Everything is handled through email because that's how civilized people did it.
+
+<br><br>
+
+Fill out the form below, click the button, attach your file, and send it.
+
+</font>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<table width="100%" cellpadding="8" bgcolor="#C0C0C0" border="3" style="border-style: outset;">
 <tr>
 <td bgcolor="#000080" align="center">
 <font color="#FFFFFF" face="Arial">
@@ -10,51 +133,185 @@
 <tr>
 <td bgcolor="#FFFFFF">
 
+<form onsubmit="submitAnimation(); return false;">
+
 <font face="Arial" size="-1" color="#000000">
 
-Name / Handle:<br>
-<input type="text" size="40"><br><br>
+<b>Name / Handle:</b><br>
+<input type="text" id="name" size="40">
 
-Animation Title:<br>
-<input type="text" size="40"><br><br>
+<br><br>
 
-Animation Type:<br>
-<select>
-<option>SWF</option>
-<option>Video</option>
-<option>Other</option>
+<b>Animation Title:</b><br>
+<input type="text" id="title" size="40">
+
+<br><br>
+
+<b>Animation Type:</b><br>
+<select id="type">
+    <option>SWF</option>
+    <option>Video</option>
+    <option>Other</option>
 </select>
 
 <br><br>
 
-Description:<br>
-<textarea rows="5" cols="40"></textarea>
+<b>Description:</b><br>
+<textarea id="description" rows="6" cols="42"></textarea>
 
 <br><br>
 
 <center>
 
-<font size="-1">
-This form doesn't actually upload anything.<br>
-Attach your file to an email and send it to:
-</font>
-
-<br><br>
-
-<b>atomix_submit@protonmail.com</b>
-
-<br><br>
-
-<a href="mailto:atomix_submit@protonmail.com">
-<font color="#FF0000" face="Comic Sans MS" size="+1">
-<b>[ OPEN EMAIL ]</b>
-</font>
-</a>
+<input
+    type="submit"
+    value="OPEN EMAIL FOR SUBMISSION"
+    style="
+        font-family: Comic Sans MS, cursive;
+        font-size: 14px;
+        font-weight: bold;
+        color: #FF0000;
+        background-color: #FFFF00;
+        border: 3px outset #808080;
+        padding: 4px 10px;
+        cursor: pointer;
+    ">
 
 </center>
+
+</font>
+
+</form>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<table width="100%" cellpadding="5" bgcolor="#C0C0C0" border="3" style="border-style: outset;">
+<tr>
+<td bgcolor="#800000" align="center">
+<font color="#FFFFFF" face="Arial">
+<b>SUBMISSION RULES</b>
+</font>
+</td>
+</tr>
+
+<tr>
+<td bgcolor="#FFFFFF">
+
+<font face="Arial" size="-1" color="#000000">
+
+<ul>
+<li>Stick figures are preferred.</li>
+<li>SWF files are preferred.</li>
+<li>Videos are also accepted.</li>
+<li>Please submit your own work.</li>
+<li>Include a title.</li>
+<li>Include a description.</li>
+<li>If your animation crashes Flash Player, that's impressive but not ideal.</li>
+</ul>
 
 </font>
 
 </td>
 </tr>
 </table>
+
+</td>
+
+<!-- RIGHT SIDEBAR -->
+<td valign="top" width="150" bgcolor="#C0C0C0">
+
+<table width="100%" border="3" bgcolor="#808080" style="border-style: outset;">
+<tr>
+<td align="center">
+<font color="#FFFFFF" face="Arial">
+<b>PRO TIP</b>
+</font>
+</td>
+</tr>
+</table>
+
+<br>
+
+<table width="100%" cellpadding="4">
+<tr>
+<td bgcolor="#FFFFFF" align="center" style="border-style: outset; border-width:2px;">
+<font face="Arial" size="-1">
+Keep backups of your FLA files.
+You'll thank yourself later.
+</font>
+</td>
+</tr>
+</table>
+
+<br>
+
+<table width="100%" border="3" bgcolor="#FFA500" style="border-style: outset;">
+<tr>
+<td align="center">
+<font color="#FFFFFF" face="Arial" size="-1">
+<b>REMINDER</b>
+</font>
+</td>
+</tr>
+
+<tr>
+<td bgcolor="#FFFFFF" align="center">
+
+<font face="Arial" size="-1" color="#000000">
+Every great animator started with a terrible first animation.
+</font>
+
+</td>
+</tr>
+</table>
+
+</td>
+
+</tr>
+</table>
+
+<br>
+
+<font face="Arial" size="-2" color="#00FF00">
+Atomix &copy; 2026 - A Bazement Production<br>
+Best viewed with Internet Explorer and unreasonable confidence.
+</font>
+
+</center>
+
+<script>
+function submitAnimation() {
+
+    const name = document.getElementById("name").value;
+    const title = document.getElementById("title").value;
+    const type = document.getElementById("type").value;
+    const description = document.getElementById("description").value;
+
+    const subject =
+        encodeURIComponent("Atomix Submission - " + title);
+
+    const body = encodeURIComponent(
+`Name / Handle: ${name}
+
+Animation Title: ${title}
+
+Animation Type: ${type}
+
+Description:
+${description}
+
+(Attach your animation file before sending.)`
+    );
+
+    window.location.href =
+        `mailto:atomix_submit@protonmail.com?subject=${subject}&body=${body}`;
+}
+</script>
+
+</body>
+</html>
+```
